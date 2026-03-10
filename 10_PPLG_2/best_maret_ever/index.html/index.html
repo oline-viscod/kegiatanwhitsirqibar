@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Bulan Terbest 2025</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container pop" id="opening">
+    <h1>✨ Welcome ✨</h1>
+    <p>Klik tombol di bawah ini</p>
+    <button onclick="openStory()">OPEN</button>
+  </div>
+
+  <div class="story pop hidden" id="story">
+    <h2>ini dia bulan yang terbest menurut caroline karenaaa...</h2>
+
+    <p>Maret adalah bulan terbaikku di tahun 2025.</p>
+
+    <p>
+      Sebelum bulan itu, tepatnya di bulan Februari, aku dikasih ujian sama Tuhan.
+      Aku yang ceroboh kehilangan handphone dan uang sekitar satu jutaan,
+      dan sampai sekarang nggak kembali.
+    </p>
+
+    <p>
+      Aku juga kehilangan kontak teman dekatku, Putra.
+      Kami sudah berteman dua tahun dan aku sayang banget sama dia.
+    </p>
+
+    <p>
+      Di bulan Maret aku dapet liburan yang happy banget,
+      dapet uang jajan lebih, bisa main wahana di pantai sepuasnya,
+      dan bikin memori baru.
+    </p>
+
+    <p>
+      Puncaknya, di akhir Maret aku nemuin lagi kontak Putra
+      di handphone keduaku yang jarang dipakai.
+      Aku takut ngechat duluan, tapi ternyata dibalas.
+    </p>
+
+    <p>
+      Sampai sekarang hubungan pertemanan kami masih bertahan.
+      Karena itu, Maret jadi bulan terbest versiku 🤍
+    </p>
+  </div>
+
+  <script>
+    function openStory() {
+      const opening = document.getElementById("opening");
+      const story = document.getElementById("story");
+
+      opening.classList.add("hidden");
+      story.classList.remove("hidden");
+      story.classList.add("show");
+    }
+  </script>
+
+</body>
+</html>
